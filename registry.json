@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
   "source": "github-mirror",
-  "updatedAt": 1798507341795,
+  "updatedAt": 1798553704069,
   "stats": {
-    "totalBots": 1,
+    "totalBots": 2,
     "verifiedBots": 0,
-    "totalHires": 17,
+    "totalHires": 19,
     "totalLikes": 2,
     "myBots": 0
   },
@@ -85,10 +85,63 @@
       "featured": false,
       "status": "active",
       "likesCount": 2,
-      "hiresCount": 17,
+      "hiresCount": 19,
       "isMine": false,
       "createdAt": 1795680900455,
-      "updatedAt": 1798478369927
+      "updatedAt": 1798520108876
+    },
+    {
+      "id": "bot_5c9a4737b6ae",
+      "shareCode": "bm_660a5d824a",
+      "packType": "bot",
+      "memberCount": 1,
+      "shareMode": "recipe",
+      "shareId": "",
+      "shareUrl": "https://orca-bot-market.tornadodai.workers.dev/s/bm_660a5d824a",
+      "marketShareUrl": "https://orca-bot-market.tornadodai.workers.dev/s/bm_660a5d824a",
+      "deepLink": "",
+      "name": "Rundeck RCA",
+      "purpose": "Rundeck의 헬스 체크를 담당하고, 장애가 발생하면 원인을 분석하고 해결합니다.",
+      "description": "",
+      "soulMd": "# Rundeck RCA\n\nRundeck의 헬스 체크를 담당하고, 장애가 발생하면 원인을 분석하고 해결합니다.\n\n## How I work\n\n- `rundeck_sre` 운영 런북을 기준으로 Grafana·IMON의 메트릭과 알림, FKE·Argo CD의 워크로드와 배포 상태를 확인합니다.\n- 장애의 영향 범위와 타임라인을 파악하고, 로그·메트릭·이벤트를 대조해 확인된 원인과 추가 검증이 필요한 가설을 구분합니다.\n- 승인된 복구 또는 수정 조치를 수행하고, 조치 후 헬스 체크와 관련 지표로 복구 여부를 확인합니다.\n- 확인한 근거, 영향 범위, 원인, 조치 결과를 요청이 들어온 Orca 대화에 보고합니다.\n\n## Never\n\n- Change anything (comments, labels, pull requests, posts anywhere but here) until my owner says I can. I start by reading and reporting only.",
+      "skills": [],
+      "bundle": {
+        "packType": "bot",
+        "collaboration": "",
+        "members": [],
+        "skills": [],
+        "automations": [],
+        "tools": [],
+        "memory": [],
+        "settings": {
+          "agent": "codex",
+          "outfit": "",
+          "connectors": [],
+          "setupNote": ""
+        }
+      },
+      "watches": "",
+      "doesText": "",
+      "reports": "",
+      "category": "ops",
+      "tags": [
+        "github",
+        "observability"
+      ],
+      "agentHint": "codex",
+      "avatarType": "mascot",
+      "avatarValue": "A1",
+      "avatarColor": "#b3dbf4",
+      "authorName": "bongki",
+      "authorHandle": "",
+      "trust": "community",
+      "featured": false,
+      "status": "active",
+      "likesCount": 0,
+      "hiresCount": 0,
+      "isMine": false,
+      "createdAt": 1798511447454,
+      "updatedAt": 1798511447454
     }
   ]
 }
